@@ -1,17 +1,55 @@
-# anuncios_veiculos
+# Anúncios de Veículos
 
-Aplicativo de anúncios de veículos
+Aplicativo mobile desenvolvido em Flutter e Dart, com integração a uma API REST para gerenciamento e consulta de anúncios de veículos.
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+- Cadastro, edição e exclusão de marcas.
+- Cadastro, edição e exclusão de modelos.
+- Gerenciamento de cidades.
+- Gerenciamento de anúncios de veículos.
+- Pesquisa por modelo, ano e valor.
+- Integração com serviços web REST.
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologias utilizadas
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Provider
+- HTTP
+- API REST
+- Material Design
+- Git e GitHub
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Arquitetura do projeto
+
+O projeto utiliza uma estrutura organizada em camadas:
+
+- models: representação dos dados.
+- views: interfaces e telas do aplicativo.
+- viewmodels: gerenciamento de estado e lógica.
+- services: comunicação com a API REST.
+
+## Como executar
+
+Requisitos: Flutter SDK, Android SDK e emulador Android ou dispositivo físico.
+
+```bash
+git clone https://github.com/tubarao33/anuncios-veiculos-flutter.git
+cd anuncios-veiculos-flutter
+flutter pub get
+flutter run
+```
+
+## Validação
+
+- Análise estática sem erros.
+- Compilação APK Android ARM64 realizada com sucesso.
+- Execução validada no Android 14.
+- Projeto baixado e executado diretamente do GitHub.
+
+## Autor
+
+Vinicius Guerra
+
+Projeto acadêmico desenvolvido na UTFPR, com foco em desenvolvimento Front-end Mobile, integração de APIs e organização de código.
